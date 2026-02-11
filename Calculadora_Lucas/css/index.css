@@ -1,0 +1,69 @@
+body {
+    display: flex;           /* Ativa o Flexbox */
+    justify-content: center; /* Centraliza na horizontal */
+    align-items: center;     /* Centraliza na vertical */
+    height: 100vh;           /* Altura total da tela */
+    margin: 0;               /* Remove margens do navegador */
+    background-color: #e0e5ec; /* Cor de fundo suave */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* 2. O CORPO DA CALCULADORA (RETÂNGULO VERTICAL ARREDONDADO) */
+.calculadora {
+    width: 320px;            /* Largura fixa */
+    height: 450px;           /* Altura maior (vertical) */
+    background-color: #2d3436; /* Cor escura moderna */
+    border-radius: 40px;     /* BORDAS ARREDONDADAS */
+    padding: 30px;           /* Espaçamento interno */
+    box-shadow: 20px 20px 60px #bebebe, 
+                -20px -20px 60px #ffffff; /* Efeito de sombra */
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* 3. O VISOR DA CALCULADORA */
+.visor {
+    width: 100%;
+    height: 100px;
+    background-color: #dfe6e9;
+    border: 2px solid #636e72 ;     /* Visor também arredondado */
+    border-radius: 20px;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    padding: 0 20px;
+    font-size: 2.5rem;
+    color: #2d3436;
+    box-sizing: border-box;
+    box-shadow: inset 5px 5px 10px #b2bec3;
+}
+
+/* 4. ÁREA DOS BOTÕES (EXEMPLO) */
+.teclado {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    flex-grow: 1;
+}
+
+.botao {
+    background-color: #636e72;
+    border: none;
+    border-radius: 15px;
+    color: white;
+    font-size: 1.2rem;
+    cursor: pointer;
+    transition: 0.2s;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.botao:hover {
+    background-color: #b2bec3;
+}
+
+.botao.operacao {
+    background-color: #fd9644;
+}
